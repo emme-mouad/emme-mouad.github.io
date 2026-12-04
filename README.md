@@ -2,7 +2,7 @@
 
 Site personnel : **https://emme-mouad.github.io**
 
-Étudiant en 2ᵉ année de BTS SIO option SLAM au lycée Lamartine de Mâcon, je recherche un stage du **11 janvier au 12 février 2027**.
+Étudiant en 2ᵉ année de BTS SIO option SLAM au lycée Lamartine de Mâcon.
 
 - Page unique en HTML, CSS et JavaScript, sans framework ni dépendance
 - Bilingue français / anglais (détection de la langue du navigateur, choix mémorisé)

@@ -9,7 +9,7 @@
   var I18N = {
     en: {
       'meta.title': 'Mouad Tounani — Software Development Student',
-      'meta.description': 'Portfolio of Mouad Tounani, second-year BTS SIO student in software development based in Mâcon, France. Looking for an internship from 11 January to 12 February 2027.',
+      'meta.description': 'Portfolio of Mouad Tounani, second-year BTS SIO student in software development based in Mâcon, France.',
 
       'a11y.skip': 'Skip to content',
       'a11y.sections': 'Sections',
@@ -21,8 +21,6 @@
       'nav.experience': 'Experience',
       'nav.skills': 'Skills',
 
-      'hero.statusLabel': 'Open to an internship',
-      'hero.statusDates': '11 Jan – 12 Feb 2027',
       'hero.role': 'Software development student — BTS SIO SLAM, 2nd year',
       'hero.lede': 'I build web and desktop applications backed by relational databases, with a focus on clean, secure code.',
       'hero.cv': 'Download CV',
@@ -116,8 +114,8 @@
       'sk.ar': 'Arabic (Moroccan)',
       'sk.arLvl': 'Fluent (spoken)',
 
-      'contact.title': 'Have an internship to offer?',
-      'contact.body': 'Available from 11 January to 12 February 2027, in Mâcon and the surrounding area.',
+      'contact.title': 'Want to know more?',
+      'contact.body': "Questions about my projects or my background? I'd be glad to hear from you.",
       'contact.cta': 'Get in touch',
 
       'foot.note': 'Built with HTML, CSS and JavaScript, hosted on GitHub Pages.'
@@ -125,7 +123,7 @@
 
     fr: {
       'meta.title': 'Mouad Tounani — Étudiant en développement informatique',
-      'meta.description': 'Portfolio de Mouad Tounani, étudiant en 2ᵉ année de BTS SIO option SLAM à Mâcon. Recherche un stage du 11 janvier au 12 février 2027.',
+      'meta.description': 'Portfolio de Mouad Tounani, étudiant en 2ᵉ année de BTS SIO option SLAM à Mâcon.',
 
       'a11y.skip': 'Aller au contenu',
       'a11y.sections': 'Sections',
@@ -137,8 +135,6 @@
       'nav.experience': 'Expérience',
       'nav.skills': 'Compétences',
 
-      'hero.statusLabel': 'Disponible pour un stage',
-      'hero.statusDates': '11 janv. – 12 févr. 2027',
       'hero.role': 'Étudiant en BTS SIO option SLAM — 2ᵉ année',
       'hero.lede': 'Je développe des applications web et de bureau reliées à des bases de données, avec un code propre et sécurisé.',
       'hero.cv': 'Télécharger le CV',
@@ -232,8 +228,8 @@
       'sk.ar': 'Arabe (marocain)',
       'sk.arLvl': "Courant à l'oral",
 
-      'contact.title': 'Vous proposez un stage ?',
-      'contact.body': 'Disponible du 11 janvier au 12 février 2027, à Mâcon et dans les environs.',
+      'contact.title': "Envie d'en savoir plus ?",
+      'contact.body': 'Une question sur mes projets ou mon parcours ? Écrivez-moi, je vous répondrai avec plaisir.',
       'contact.cta': 'Me contacter',
 
       'foot.note': 'Réalisé en HTML, CSS et JavaScript, hébergé sur GitHub Pages.'
