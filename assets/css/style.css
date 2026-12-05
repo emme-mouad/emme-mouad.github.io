@@ -403,6 +403,13 @@ html:not(.collapsible) .project__toggle .chev { display: none; }
 .timeline .entry__org { color: var(--mute); font-weight: 400; }
 
 /* --------------------------------------------------------------------------
+   Tech watch — short card linking to the separate site (/veille/)
+   -------------------------------------------------------------------------- */
+
+.veille__body { margin-top: 6px; max-width: 70ch; }
+.veille__chips { margin-top: 14px; }
+
+/* --------------------------------------------------------------------------
    Call to action — navy, like the hero
    -------------------------------------------------------------------------- */
 

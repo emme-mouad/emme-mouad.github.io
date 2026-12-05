@@ -20,6 +20,7 @@
       'nav.projects': 'Projects',
       'nav.experience': 'Experience',
       'nav.skills': 'Skills',
+      'nav.veille': 'Tech watch',
 
       'hero.role': 'Software development student — BTS SIO SLAM, 2nd year',
       'hero.lede': 'I build web and desktop applications backed by relational databases, with a focus on clean, secure code.',
@@ -84,6 +85,14 @@
       'edu.geo.org': 'Italy · 2D/3D design',
 
       'skills.title': 'Skills',
+
+      'veille.title': 'Tech watch',
+      'veille.theme': 'AI, a double-edged sword for cybersecurity',
+      'veille.body': 'My BTS tech watch: how AI is changing cybersecurity for attackers, defenders and developers. Articles are collected automatically every week from RSS feeds, then I select and comment on them.',
+      'veille.att': 'Attackers',
+      'veille.def': 'Defenders',
+      'veille.dev': 'Developers',
+      'veille.cta': 'See the tech watch',
       'proj.hint': 'Hover a project for details',
       'proj.hintTap': 'Tap a project for details',
       'a11y.filters': 'Skill categories',
@@ -134,6 +143,7 @@
       'nav.projects': 'Projets',
       'nav.experience': 'Expérience',
       'nav.skills': 'Compétences',
+      'nav.veille': 'Veille',
 
       'hero.role': 'Étudiant en BTS SIO option SLAM — 2ᵉ année',
       'hero.lede': 'Je développe des applications web et de bureau reliées à des bases de données, avec un code propre et sécurisé.',
@@ -198,6 +208,14 @@
       'edu.geo.org': 'Italie · conception 2D/3D',
 
       'skills.title': 'Compétences',
+
+      'veille.title': 'Veille informatique',
+      'veille.theme': "L'IA, une arme à double tranchant pour la cybersécurité",
+      'veille.body': "Ma veille de BTS : comment l'IA change la cybersécurité, côté attaquants, défenseurs et développeurs. Les articles sont collectés automatiquement chaque semaine depuis des flux RSS, puis je les sélectionne et les commente.",
+      'veille.att': 'Attaquants',
+      'veille.def': 'Défenseurs',
+      'veille.dev': 'Développeurs',
+      'veille.cta': 'Voir la veille',
       'proj.hint': 'Survolez un projet pour le détail',
       'proj.hintTap': 'Touchez un projet pour le détail',
       'a11y.filters': 'Catégories de compétences',

@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=12">
+<link rel="stylesheet" href="assets/css/style.css?v=13">
 
 <script>
   /* Pick the language before first paint: saved choice, else the browser's. */
@@ -42,6 +42,7 @@
     <a href="#projects" data-i18n="nav.projects">Projects</a>
     <a href="#experience" data-i18n="nav.experience">Experience</a>
     <a href="#skills" data-i18n="nav.skills">Skills</a>
+    <a href="veille/" data-i18n="nav.veille">Tech watch</a>
   </nav>
   <div class="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:a11y.lang">
     <span class="lang__thumb" aria-hidden="true"></span>
@@ -368,6 +369,20 @@
     </div>
   </section>
 
+  <!-- Tech watch: separate site, emme-mouad.github.io/veille -->
+  <section class="card reveal" id="veille" aria-labelledby="veille-h">
+    <h2 class="card__title" id="veille-h" data-i18n="veille.title">Tech watch</h2>
+    <p class="entry__title" data-i18n="veille.theme">AI, a double-edged sword for cybersecurity</p>
+    <p class="veille__body" data-i18n="veille.body">My BTS tech watch: how AI is changing cybersecurity for attackers, defenders and developers. Articles are collected automatically every week from RSS feeds, then I select and comment on them.</p>
+    <ul class="chips veille__chips">
+      <li data-i18n="veille.att">Attackers</li><li data-i18n="veille.def">Defenders</li><li data-i18n="veille.dev">Developers</li><li>RSS</li><li>GitHub Actions</li>
+    </ul>
+    <a class="more" href="veille/">
+      <span data-i18n="veille.cta">See the tech watch</span>
+      <svg class="icon" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>
+    </a>
+  </section>
+
   <!-- Contact -->
   <section class="card card--cta reveal" aria-labelledby="contact-h">
     <div class="cta__text">
@@ -392,6 +407,6 @@
 
 </main>
 
-<script src="assets/js/main.js?v=14"></script>
+<script src="assets/js/main.js?v=15"></script>
 </body>
 </html>
