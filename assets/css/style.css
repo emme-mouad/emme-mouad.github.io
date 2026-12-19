@@ -350,6 +350,7 @@ html:not(.collapsible) .project__toggle .chev { display: none; }
   font-size: var(--fs-small); font-weight: 600; color: var(--accent);
 }
 .more:hover { color: var(--accent-ink); }
+.more + .more { margin-left: 18px; }
 .note { margin-top: 12px; font-size: var(--fs-small); color: var(--mute); font-style: italic; }
 
 /* --------------------------------------------------------------------------

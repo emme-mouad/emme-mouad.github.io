@@ -33,6 +33,7 @@
       'proj.done': 'Done',
       'proj.wip': 'In progress',
       'proj.code': 'View code on GitHub',
+      'proj.live': 'Visit the website',
       'proj.private': 'Private repository — code available on request.',
 
       'proj.app.title': 'Cinema management app',
@@ -67,8 +68,8 @@
       'proj.hotelWeb.short': 'Public site with customer accounts and online booking',
       'proj.hotelWeb.d1': "Customers browse the chain's hotels, with their rooms, amenities and photos.",
       'proj.hotelWeb.d2': 'Customer accounts with hashed passwords, login and a menu that adapts to the session.',
-      'proj.hotelWeb.d3': "Next: online booking of several available rooms and a page listing each customer's bookings.",
-      'proj.hotelWeb.d4': 'Same pair and data model as the desktop app; I build the hotel list, sign-up and booking (US1, US3, US5).',
+      'proj.hotelWeb.d3': "Online booking of several available rooms and a page listing each customer's bookings, with a summary.",
+      'proj.hotelWeb.d4': 'Same pair and data model as the desktop app; I built the hotel list, sign-up and booking (US1, US3, US5).',
 
       'exp.title': 'Experience',
       'exp.ocp.role': 'IT intern — web development',
@@ -156,6 +157,7 @@
       'proj.done': 'Terminé',
       'proj.wip': 'En cours',
       'proj.code': 'Voir le code sur GitHub',
+      'proj.live': 'Voir le site en ligne',
       'proj.private': 'Dépôt privé — code disponible sur demande.',
 
       'proj.app.title': 'Application de gestion de cinéma',
@@ -190,8 +192,8 @@
       'proj.hotelWeb.short': 'Site public avec comptes clients et réservation en ligne',
       'proj.hotelWeb.d1': 'Les clients consultent les hôtels de la chaîne, avec leurs chambres, équipements et photos.',
       'proj.hotelWeb.d2': 'Comptes clients avec mot de passe haché, connexion et menu adapté à la session.',
-      'proj.hotelWeb.d3': 'À venir : réservation en ligne de plusieurs chambres disponibles et liste des réservations du client.',
-      'proj.hotelWeb.d4': "Même binôme et même modèle de données que l'application de bureau ; je développe la liste des hôtels, l'inscription et la réservation (US1, US3, US5).",
+      'proj.hotelWeb.d3': 'Réservation en ligne de plusieurs chambres disponibles et liste des réservations du client, avec un récapitulatif.',
+      'proj.hotelWeb.d4': "Même binôme et même modèle de données que l'application de bureau ; j'ai développé la liste des hôtels, l'inscription et la réservation (US1, US3, US5).",
 
       'exp.title': 'Expérience',
       'exp.ocp.role': 'Stagiaire informatique — développement web',
